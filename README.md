@@ -1,3 +1,5 @@
+
+
 # ⚡ ClaudeStrike
 
 AI-Powered Pentesting Assistant with MCP Integration for Kali Linux
@@ -36,7 +38,7 @@ chmod +x install.sh
 
 - Kali Linux (or Debian-based system)
 - Python 3.8+
-- Anthropic API key ([Get one here](https://console.anthropic.com))
+- Anthropic API key set in the `ANTHROPIC_API_KEY` environment variable ([Get one here](https://console.anthropic.com))
 
 ## Usage
 
